@@ -1,0 +1,10 @@
+name: ara3481
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shade Garden Watering Calculator — estimates watering for shade beds: litres per week, per plant and across the season (ARA 3481, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3481:
+    main: src/main.cr
